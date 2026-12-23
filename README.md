@@ -110,4 +110,15 @@ Author
 
 Isha
 
-GitHub: isha240903
+GitHub: isha240903 
+
+## Application Screenshots
+
+### Audit Dashboard
+![Audit Dashboard](screenshots/dashboard.png)
+
+### Audit Findings
+![Audit Findings](screenshots/audit_findings.png)
+
+### AI-Powered Explanation
+![AI Explanation](screenshots/ai_explanation.png)
