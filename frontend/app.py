@@ -1,7 +1,11 @@
-from audit_engine.llm_explainer import explain_audit_results
-import streamlit as st
 import sys
 from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from audit_engine.llm_explainer import explain_audit_results
+
+import streamlit as st
 import json
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
